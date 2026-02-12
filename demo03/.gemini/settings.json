@@ -1,0 +1,17 @@
+{
+  "skills": {
+    "enabled": false
+  },
+  "hooksConfig": {
+    "enabled": true
+  },
+  "security": {
+    "blockGitExtensions": true,
+    "allowedExtensions": ["godoctor"]
+  },
+  "tools": {
+    "core": [
+      "run_shell_command"
+    ]
+  }
+}

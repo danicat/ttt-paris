@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "enabled": false
+  },
+  "hooksConfig": {
+    "enabled": false
+  },
+  "security": {
+    "blockGitExtensions": true,
+    "allowedExtensions": []
+  }
+}

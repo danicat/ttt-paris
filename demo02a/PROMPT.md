@@ -1,0 +1,1 @@
+Create an MCP server in Go that implements the `hello_world` tool
